@@ -12,7 +12,7 @@ export class Taller4 {
   producto = resource({
     loader: async () => {
       
-        const response = await fetch('http://136.114.93.97:8080/producto');      
+        const response = await fetch('http://34.28.193.24:8080/producto');      
         return await response.json();
 
     },
